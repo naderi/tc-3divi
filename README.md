@@ -14,7 +14,7 @@ Large models load in the background, thumbnails show up in Total Commander's thu
 - **LDraw:** `.ldr`, `.mpd` (several files in one), `.dat` – the parts come from your LDraw library (see below)
 - **glTF** and **GLB**, **FBX**, **3DS**, **DXF**, **LWO** and **LWS** (LightWave), **AC** (AC3D), **ASE**, **DAE** (Collada), **3MF**, **AMF**, **X3D**, **MS3D**, **MD2**, **MD3**, **MD5MESH**, **MDC**, **COB**, **XGL**, **Q3O**, **Q3S**, **PMX**, **OGEX**
 
-Files with a shared extension are recognized by their content, so a `configure.ac` or an unrelated `.dat` file still opens as text. DXF files that contain only 2D drawings (lines, arcs, text) are left to the next Lister plugin.
+Files with a shared extension are recognized by their content, so a `configure.ac` or an unrelated `.dat` file still opens as text. DXF files that contain only 2D drawings (lines, arcs, polylines, text) are left to the next Lister plugin.
 
 ## Features
 
