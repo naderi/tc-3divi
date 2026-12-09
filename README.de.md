@@ -3,7 +3,7 @@
 [English](README.md) | **Deutsch**
 
 Ein 3D-Modell-Viewer (Lister-Plugin) für den [Total Commander](https://www.ghisler.com), 32 und 64 Bit.
-F3 auf einer 3D-Datei, und du drehst sie mit der Maus: STL, OBJ mit Materialien und Texturen, PLY, OFF, LDraw, glTF, FBX, 3DS, DXF, 3MF, Collada und mehr.
+F3 auf einer 3D-Datei, und du drehst sie mit der Maus: STL, OBJ mit Materialien und Texturen, PLY, OFF, LDraw, glTF, FBX, 3DS, DXF, 3MF, Collada, IFC-Gebäudemodelle und mehr.
 Große Modelle laden im Hintergrund, Vorschaubilder erscheinen in der Miniaturansicht des Total Commander, und ein Modell lässt sich in ein anderes Format speichern. Natives Direct3D 11, außer dem Plugin muss nichts installiert werden.
 
 ![3divi zeigt ein texturiertes OBJ-Modell](docs/screenshot.de.png)
@@ -13,6 +13,7 @@ Große Modelle laden im Hintergrund, Vorschaubilder erscheinen in der Miniaturan
 - **STL** (binär und ASCII), **OBJ** (mit `.mtl`-Farben und `map_Kd`-Texturen, Vierecke und Vielecke, negative Indizes), **PLY** (ASCII und binär, Vertexfarben und Normalen, Dreiecksstreifen, Punktwolken), **OFF** (auch mit Farben)
 - **LDraw:** `.ldr`, `.mpd` (mehrere Dateien in einer), `.dat` – die Teile kommen aus deiner LDraw-Bibliothek (siehe unten)
 - **glTF** und **GLB**, **FBX**, **3DS**, **DXF**, **LWO** und **LWS** (LightWave), **AC** (AC3D), **ASE**, **DAE** (Collada), **3MF**, **AMF**, **X3D**, **MS3D**, **MD2**, **MD3**, **MD5MESH**, **MDC**, **COB**, **XGL**, **Q3O**, **Q3S**, **PMX**, **OGEX**
+- **IFC**-Gebäudemodelle (IFC2x3, IFC4, IFC4x3) mit ihren Farben und durchsichtigem Glas. Öffnungen, Räume und räumliche Zonen werden nicht gezeichnet, Bauteileigenschaften werden nicht angezeigt, und `.ifczip` wird nicht unterstützt
 
 Dateien mit einer mehrfach verwendeten Endung werden am Inhalt erkannt. Eine `configure.ac` oder eine fremde `.dat`-Datei öffnet sich deshalb weiter als Text. DXF-Dateien, die nur 2D-Zeichnungen enthalten (Linien, Bögen, Polylinien, Text), überlässt 3divi dem nächsten Lister-Plugin.
 
@@ -76,7 +77,7 @@ Korrekturen und neue Übersetzungen von Muttersprachlern sind sehr willkommen �
 
 ## Lizenz
 
-Freeware – frei nutzbar, aber **nicht zum Verkauf**. Siehe [LICENSE](LICENSE). 3divi enthält die [Open Asset Import Library](https://github.com/assimp/assimp) (BSD), zlib und weitere Open-Source-Komponenten; ihre Lizenzen stehen in `THIRD-PARTY-LICENSES.txt` im Download.
+Freeware – frei nutzbar, aber **nicht zum Verkauf**. Siehe [LICENSE](LICENSE). 3divi enthält die [Open Asset Import Library](https://github.com/assimp/assimp) (BSD), [web-ifc](https://github.com/ThatOpen/engine_web-ifc) (MPL-2.0), zlib und weitere Open-Source-Komponenten; ihre Lizenzen stehen in `THIRD-PARTY-LICENSES.txt` im Download.
 
 ## Unterstützung
 
