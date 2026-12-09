@@ -13,7 +13,7 @@ Große Modelle laden im Hintergrund, Vorschaubilder erscheinen in der Miniaturan
 - **STL** (binär und ASCII), **OBJ** (mit `.mtl`-Farben und `map_Kd`-Texturen, Vierecke und Vielecke, negative Indizes), **PLY** (ASCII und binär, Vertexfarben und Normalen, Dreiecksstreifen, Punktwolken), **OFF** (auch mit Farben)
 - **LDraw:** `.ldr`, `.mpd` (mehrere Dateien in einer), `.dat` – die Teile kommen aus deiner LDraw-Bibliothek (siehe unten)
 - **glTF** und **GLB**, **FBX**, **3DS**, **DXF**, **LWO** und **LWS** (LightWave), **AC** (AC3D), **ASE**, **DAE** (Collada), **3MF**, **AMF**, **X3D**, **MS3D**, **MD2**, **MD3**, **MD5MESH**, **MDC**, **COB**, **XGL**, **Q3O**, **Q3S**, **PMX**, **OGEX**
-- **IFC**-Gebäudemodelle (IFC2x3, IFC4, IFC4x3) mit ihren Farben und durchsichtigem Glas. Öffnungen, Räume und räumliche Zonen werden nicht gezeichnet, Bauteileigenschaften werden nicht angezeigt, und `.ifczip` wird nicht unterstützt
+- **IFC**-Gebäudemodelle (IFC2x3, IFC4, IFC4x3; `.ifc` und `.ifczip`) mit ihren Farben und durchsichtigem Glas. Räume lassen sich im Kontextmenü mit *Räume anzeigen* einblenden; sie werden durchscheinend über das Gebäude gezeichnet. Öffnungen und räumliche Zonen werden nicht gezeichnet, Bauteileigenschaften werden nicht angezeigt
 
 Dateien mit einer mehrfach verwendeten Endung werden am Inhalt erkannt. Eine `configure.ac` oder eine fremde `.dat`-Datei öffnet sich deshalb weiter als Text. DXF-Dateien, die nur 2D-Zeichnungen enthalten (Linien, Bögen, Polylinien, Text), überlässt 3divi dem nächsten Lister-Plugin.
 
@@ -42,7 +42,7 @@ Dateien mit einer mehrfach verwendeten Endung werden am Inhalt erkannt. Eine `co
 1. **`3divi.zip`** aus dem [neuesten Release](https://github.com/naderi/tc-3divi/releases/latest) herunterladen.
 2. Die ZIP-Datei im Total Commander öffnen (Enter auf der Datei) und die Frage nach der Installation des Plugins bestätigen.
 
-Die Einstellungen stehen in `3divi.ini` neben dem Plugin: `Mode`, `Grid`, `Axes`, `Bar`, `Toolbar`, `FileName`, `AA`, `Cull`, `Fps`, `Light`, `Gain`, `SwapUp_<FORMAT>` (z. B. `SwapUp_DXF=1`), `Theme` (0 automatisch, 1 hell, 2 dunkel) und `Language` (`de` oder `en`, sonst wie Windows).
+Die Einstellungen stehen in `3divi.ini` neben dem Plugin: `Mode`, `Grid`, `Axes`, `Bar`, `Toolbar`, `FileName`, `AA`, `Cull`, `Fps`, `Light`, `Gain`, `Rooms`, `SwapUp_<FORMAT>` (z. B. `SwapUp_DXF=1`), `Theme` (0 automatisch, 1 hell, 2 dunkel) und `Language` (`de` oder `en`, sonst wie Windows).
 
 **Wenn du auch TreeView nutzt:** Beide Plugins öffnen `.dae`-Dateien. Stelle 3divi in der Liste der Lister-Plugins vor TreeView (*Konfigurieren > Optionen > Plugins*), dann öffnen sich Collada-Modelle hier, und andere XML-Dateien mit der Endung `.dae` gehen weiter an TreeView.
 

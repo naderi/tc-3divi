@@ -13,7 +13,7 @@ Large models load in the background, thumbnails show up in Total Commander's thu
 - **STL** (binary and ASCII), **OBJ** (with `.mtl` colours and `map_Kd` textures, quads and polygons, negative indices), **PLY** (ASCII and binary, vertex colours and normals, triangle strips, point clouds), **OFF** (also with colours)
 - **LDraw:** `.ldr`, `.mpd` (several files in one), `.dat` – the parts come from your LDraw library (see below)
 - **glTF** and **GLB**, **FBX**, **3DS**, **DXF**, **LWO** and **LWS** (LightWave), **AC** (AC3D), **ASE**, **DAE** (Collada), **3MF**, **AMF**, **X3D**, **MS3D**, **MD2**, **MD3**, **MD5MESH**, **MDC**, **COB**, **XGL**, **Q3O**, **Q3S**, **PMX**, **OGEX**
-- **IFC** building models (IFC2x3, IFC4, IFC4x3) with their colours and see-through glass. Openings, rooms and spatial zones are not drawn, component properties are not shown, and `.ifczip` is not supported
+- **IFC** building models (IFC2x3, IFC4, IFC4x3; `.ifc` and `.ifczip`) with their colours and see-through glass. Rooms can be shown with *Show rooms* in the context menu; they are drawn see-through over the building. Openings and spatial zones are not drawn, and component properties are not shown
 
 Files with a shared extension are recognized by their content, so a `configure.ac` or an unrelated `.dat` file still opens as text. DXF files that contain only 2D drawings (lines, arcs, polylines, text) are left to the next Lister plugin.
 
@@ -42,7 +42,7 @@ Files with a shared extension are recognized by their content, so a `configure.a
 1. Download **`3divi.zip`** from the [latest release](https://github.com/naderi/tc-3divi/releases/latest).
 2. Open the ZIP in Total Commander (Enter on the file) and confirm the question whether to install the plugin.
 
-Settings are stored in `3divi.ini` next to the plugin: `Mode`, `Grid`, `Axes`, `Bar`, `Toolbar`, `FileName`, `AA`, `Cull`, `Fps`, `Light`, `Gain`, `SwapUp_<FORMAT>` (e.g. `SwapUp_DXF=1`), `Theme` (0 automatic, 1 light, 2 dark) and `Language` (`de` or `en`, otherwise like Windows).
+Settings are stored in `3divi.ini` next to the plugin: `Mode`, `Grid`, `Axes`, `Bar`, `Toolbar`, `FileName`, `AA`, `Cull`, `Fps`, `Light`, `Gain`, `Rooms`, `SwapUp_<FORMAT>` (e.g. `SwapUp_DXF=1`), `Theme` (0 automatic, 1 light, 2 dark) and `Language` (`de` or `en`, otherwise like Windows).
 
 **If you also use TreeView:** both plugins open `.dae` files. Put 3divi before TreeView in the list of Lister plugins (*Configuration > Options > Plugins*), then Collada models open here, while other XML files with the `.dae` extension still go to TreeView.
 
