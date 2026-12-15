@@ -26,8 +26,9 @@ Files with a shared extension are recognized by their content, so a `configure.a
 - **Optimize:** welds identical vertices and removes degenerate triangles
 - **Light:** follows the camera or stays fixed in the scene; brighter or darker
 - **Transform:** rotate by 90° around X, Y or Z, switch the up axis (Z-up for STL, PLY, 3DS, DXF; Y-up for OBJ, glTF) – optionally remembered for a file format (*Always switch up axis for DXF files*) – reset
+- **View cube:** a small cube in the top right corner that turns with the model; click a face, an edge or a corner to turn the model into that view (animated), drag it to orbit. It can be switched off (*Show view cube* or the *Cube* button)
 - **Views:** front, back, left, right, top, bottom (numeric keypad), axes, grid, back-face culling, anti-aliasing, optional FPS display
-- **Toolbar:** the views, the 90° rotations, the up-axis switch, reset, shading mode, grid and axes as buttons, plus a button for the full menu (key O to hide or show)
+- **Toolbar:** the views, the 90° rotations, the up-axis switch, reset, shading mode, grid, axes and view cube as buttons, plus a button for the full menu (key O to hide or show)
 - **Previous / next file:** PgUp / PgDn (or the arrow buttons in the toolbar) show the previous or next file of the folder that 3divi supports, in natural name order
 - **Save as** STL, OBJ or PLY from the context menu – including your rotation, with the up axis converted for the target format
 - **Load texture** (context menu) applies any picture (PNG, JPG, BMP, TGA, ...) from a file dialog in the model's folder to the model, handy for models that come with several textures
@@ -42,7 +43,7 @@ Files with a shared extension are recognized by their content, so a `configure.a
 1. Download **`3divi.zip`** from the [latest release](https://github.com/naderi/tc-3divi/releases/latest).
 2. Open the ZIP in Total Commander (Enter on the file) and confirm the question whether to install the plugin.
 
-Settings are stored in `3divi.ini` next to the plugin: `Mode`, `Grid`, `Axes`, `Bar`, `Toolbar`, `FileName`, `AA`, `Cull`, `Fps`, `Light`, `Gain`, `Rooms`, `SwapUp_<FORMAT>` (e.g. `SwapUp_DXF=1`), `Theme` (0 automatic, 1 light, 2 dark) and `Language` (`de` or `en`, otherwise like Windows).
+Settings are stored in `3divi.ini` next to the plugin: `Mode`, `Grid`, `Axes`, `Cube`, `Bar`, `Toolbar`, `FileName`, `AA`, `Cull`, `Fps`, `Light`, `Gain`, `Rooms`, `SwapUp_<FORMAT>` (e.g. `SwapUp_DXF=1`), `Theme` (0 automatic, 1 light, 2 dark) and `Language` (`de` or `en`, otherwise like Windows).
 
 **If you also use TreeView:** both plugins open `.dae` files. Put 3divi before TreeView in the list of Lister plugins (*Configuration > Options > Plugins*), then Collada models open here, while other XML files with the `.dae` extension still go to TreeView.
 

@@ -26,8 +26,9 @@ Dateien mit einer mehrfach verwendeten Endung werden am Inhalt erkannt. Eine `co
 - **Optimieren:** verschmilzt identische Eckpunkte und entfernt entartete Dreiecke
 - **Licht:** folgt der Kamera oder steht fest in der Szene; heller oder dunkler
 - **Transformieren:** um X, Y oder Z um 90° drehen, Oben-Achse wechseln (Z oben bei STL, PLY, 3DS, DXF; Y oben bei OBJ, glTF) – auf Wunsch je Dateiformat gemerkt (*Oben-Achse bei DXF-Dateien immer wechseln*) –, zurücksetzen
+- **Ansichtswürfel:** ein kleiner Würfel oben rechts, der sich mit dem Modell dreht; ein Klick auf eine Fläche, Kante oder Ecke dreht das Modell in diese Ansicht (animiert), Ziehen dreht es frei. Er lässt sich ausschalten (*Ansichtswürfel anzeigen* oder der Button *Würfel*)
 - **Ansichten:** vorne, hinten, links, rechts, oben, unten (Ziffernblock), Achsen, Raster, Rückseiten ausblenden, Anti-Aliasing, optional FPS-Anzeige
-- **Symbolleiste:** die Ansichten, das Drehen um 90°, der Wechsel der Oben-Achse, Zurücksetzen, Darstellung, Raster und Achsen als Buttons, dazu ein Button für das ganze Menü (Taste O blendet sie aus oder ein)
+- **Symbolleiste:** die Ansichten, das Drehen um 90°, der Wechsel der Oben-Achse, Zurücksetzen, Darstellung, Raster, Achsen und Ansichtswürfel als Buttons, dazu ein Button für das ganze Menü (Taste O blendet sie aus oder ein)
 - **Vorige / nächste Datei:** Bild↑ / Bild↓ (oder die Pfeil-Buttons in der Symbolleiste) zeigen die vorige oder nächste Datei des Ordners, die 3divi unterstützt, in natürlicher Namensreihenfolge
 - **Speichern unter** STL, OBJ oder PLY im Kontextmenü – mit deiner Drehung, die Oben-Achse wird für das Zielformat umgerechnet
 - **Textur laden** (Kontextmenü) legt ein beliebiges Bild (PNG, JPG, BMP, TGA, ...) aus einem Dateidialog im Ordner des Modells auf das Modell, praktisch für Modelle mit mehreren Texturen
@@ -42,7 +43,7 @@ Dateien mit einer mehrfach verwendeten Endung werden am Inhalt erkannt. Eine `co
 1. **`3divi.zip`** aus dem [neuesten Release](https://github.com/naderi/tc-3divi/releases/latest) herunterladen.
 2. Die ZIP-Datei im Total Commander öffnen (Enter auf der Datei) und die Frage nach der Installation des Plugins bestätigen.
 
-Die Einstellungen stehen in `3divi.ini` neben dem Plugin: `Mode`, `Grid`, `Axes`, `Bar`, `Toolbar`, `FileName`, `AA`, `Cull`, `Fps`, `Light`, `Gain`, `Rooms`, `SwapUp_<FORMAT>` (z. B. `SwapUp_DXF=1`), `Theme` (0 automatisch, 1 hell, 2 dunkel) und `Language` (`de` oder `en`, sonst wie Windows).
+Die Einstellungen stehen in `3divi.ini` neben dem Plugin: `Mode`, `Grid`, `Axes`, `Cube`, `Bar`, `Toolbar`, `FileName`, `AA`, `Cull`, `Fps`, `Light`, `Gain`, `Rooms`, `SwapUp_<FORMAT>` (z. B. `SwapUp_DXF=1`), `Theme` (0 automatisch, 1 hell, 2 dunkel) und `Language` (`de` oder `en`, sonst wie Windows).
 
 **Wenn du auch TreeView nutzt:** Beide Plugins öffnen `.dae`-Dateien. Stelle 3divi in der Liste der Lister-Plugins vor TreeView (*Konfigurieren > Optionen > Plugins*), dann öffnen sich Collada-Modelle hier, und andere XML-Dateien mit der Endung `.dae` gehen weiter an TreeView.
 
