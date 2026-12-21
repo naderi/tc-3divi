@@ -27,6 +27,7 @@ Files with a shared extension are recognized by their content, so a `configure.a
 - **Light:** follows the camera or stays fixed in the scene; brighter or darker
 - **Transform:** rotate by 90° around X, Y or Z, switch the up axis (Z-up for STL, PLY, 3DS, DXF; Y-up for OBJ, glTF) – optionally remembered for a file format (*Always switch up axis for DXF files*) – reset
 - **View cube:** a small cube in the top right corner that turns with the model; click a face, an edge or a corner to turn the model into that view (animated), drag it to orbit. It grows while the mouse is on it; *View cube size* offers *Small*, *Medium* and *Large* (64, 96 and 128 px, 32 px more on hover; change that with `CubeHover` in `3divi.ini`). It can be switched off (*Show view cube* or the *Cube* button)
+- **Start view per file format:** turn the model as you like it, then *Transform* → *Save this view as start view*; orientation and view are used for every file of that format
 - **Views:** front, back, left, right, top, bottom (numeric keypad), axes, grid, back-face culling, anti-aliasing, optional FPS display
 - **Toolbar:** the views, the 90° rotations, the up-axis switch, reset, shading mode, grid, axes and view cube as buttons, plus a button for the full menu (key O to hide or show)
 - **Previous / next file:** PgUp / PgDn (or the arrow buttons in the toolbar) show the previous or next file of the folder that 3divi supports, in natural name order
